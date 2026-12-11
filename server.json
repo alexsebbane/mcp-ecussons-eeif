@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.alexsebbane/ecussons-groupes-locaux-eeif",
+  "title": "Écussons des groupes locaux EEIF",
+  "description": "Recherche en lecture seule dans les écussons des groupes locaux EEIF : fiches, images, histoire.",
+  "version": "1.1.0",
+  "websiteUrl": "https://lelivredesinsigneseeif.sebbane.org/",
+  "repository": {
+    "url": "https://github.com/alexsebbane/mcp-ecussons-eeif",
+    "source": "github",
+    "id": "1492592324"
+  },
+  "icons": [
+    {
+      "src": "https://lelivredesinsigneseeif.sebbane.org/mcp-icone.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    },
+    {
+      "src": "https://lelivredesinsigneseeif.sebbane.org/mcp-icone.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lelivredesinsigneseeif.sebbane.org/mcp.php",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "« Bearer <jeton> », seulement si un jeton est réglé dans la section [mcp] de livre.ini (accès libre sinon).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

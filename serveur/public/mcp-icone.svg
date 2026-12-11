@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Écussons des groupes locaux EEIF">
+  <rect width="256" height="256" rx="48" fill="#1d3a6e"/>
+  <path d="M128 30 L206 58 V122 C206 170 172 206 128 226 C84 206 50 170 50 122 V58 Z" fill="#f2c14e" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <g fill="none" stroke="#1d3a6e" stroke-width="12" stroke-linejoin="round">
+    <polygon points="128,74 167,142 89,142"/>
+    <polygon points="128,164 89,96 167,96"/>
+  </g>
+</svg>
