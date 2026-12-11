@@ -15,11 +15,6 @@
       "src": "https://lelivredesinsigneseeif.sebbane.org/mcp-icone.png",
       "mimeType": "image/png",
       "sizes": ["256x256"]
-    },
-    {
-      "src": "https://lelivredesinsigneseeif.sebbane.org/mcp-icone.svg",
-      "mimeType": "image/svg+xml",
-      "sizes": ["any"]
     }
   ],
   "remotes": [

@@ -37,7 +37,7 @@ Ce dépôt est une **copie en lecture** du code du serveur MCP, extraite du dép
 | `server.json` | Description du serveur au format du registre officiel MCP |
 | `serveur/public/mcp.php` | Point d'entrée HTTP : méthodes, CORS, jeton, limite de requêtes |
 | `serveur/app/mcp.php` | Outils et protocole JSON-RPC |
-| `serveur/public/mcp-icone.png`, `.svg` | Icône du serveur |
+| `serveur/public/mcp-icone.png` | Icône du serveur : l'écusson M6-013-02 (« éclaireuses éclaireurs israélites de france »), 256 px |
 | `outils/deploy/apache-mcp.conf` | Configuration Apache (transmission de l'en-tête `Authorization` à PHP-FPM) |
 
 Le code s'appuie sur des fonctions du site qui ne sont pas dans ce dépôt : accès à la base SQLite des fiches (`db()`, `insigne_depuis_ligne()`, `insigne_url()`, `insigne_fichier()`), pages des groupes (`lieux_carte()`, `lieux_avec_insigne()`, `texte_livre()`) et réglages (`conf()`, `base_url()`, `stockage()`, `ip_hash()`). PHP 8.2 ou plus, sans autre dépendance.

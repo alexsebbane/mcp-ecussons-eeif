@@ -361,7 +361,6 @@ function mcp_message(mixed $m): ?array
                 'websiteUrl' => base_url() . '/',
                 'icons' => [
                     ['src' => base_url() . '/mcp-icone.png', 'mimeType' => 'image/png', 'sizes' => ['256x256']],
-                    ['src' => base_url() . '/mcp-icone.svg', 'mimeType' => 'image/svg+xml', 'sizes' => ['any']],
                 ],
             ],
             'instructions' => "Catalogue des écussons des groupes locaux des Éclaireuses Éclaireurs Israélites de France (EEIF), "
