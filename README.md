@@ -1,5 +1,7 @@
 # Serveur MCP des écussons des groupes locaux EEIF
 
+[![mcptry](https://mcptry.com/badge/io.github.alexsebbane/ecussons-groupes-locaux-eeif)](https://mcptry.com/servers/io.github.alexsebbane/ecussons-groupes-locaux-eeif)
+
 Serveur [MCP](https://modelcontextprotocol.io) (Model Context Protocol), en lecture seule, qui permet à Claude ou à tout autre assistant IA compatible de chercher dans les **écussons des groupes locaux** des Éclaireuses Éclaireurs Israélites de France (EEIF), tirés du livre des groupes locaux publié sur [lelivredesinsigneseeif.sebbane.org](https://lelivredesinsigneseeif.sebbane.org/).
 
 - **Adresse** : `https://lelivredesinsigneseeif.sebbane.org/mcp.php`
